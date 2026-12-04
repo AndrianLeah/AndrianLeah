@@ -13,6 +13,8 @@ const OWNER = 'AndrianLeah'
 const REPOS = [
 	{ name: 'craft-mcp-hub', color: '#1ba572' },
 	{ name: 'ai-remove-lightcraft', color: '#f5c518' },
+	// Installs come from Cloudflare's Deploy button, so its release downloads count only updates
+	{ name: 'one-ai-memory', color: '#4c57be', downloads: false },
 ]
 
 const headers = {
@@ -78,9 +80,14 @@ function badge(label, value, color) {
 }
 
 await mkdir('badges', { recursive: true })
-for (const { name, color } of REPOS) {
-	const [repo, downloads] = await Promise.all([api(`/repos/${OWNER}/${name}`), totalDownloads(name)])
+for (const { name, color, downloads: withDownloads = true } of REPOS) {
+	const repo = await api(`/repos/${OWNER}/${name}`)
 	await writeFile(`badges/${name}-stars.svg`, badge('stars', metric(repo.stargazers_count), color))
-	await writeFile(`badges/${name}-downloads.svg`, badge('downloads', metric(downloads), color))
-	console.log(`${name}: ${repo.stargazers_count} stars, ${downloads} downloads`)
+	let line = `${name}: ${repo.stargazers_count} stars`
+	if (withDownloads) {
+		const downloads = await totalDownloads(name)
+		await writeFile(`badges/${name}-downloads.svg`, badge('downloads', metric(downloads), color))
+		line += `, ${downloads} downloads`
+	}
+	console.log(line)
 }
