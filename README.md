@@ -2,7 +2,7 @@
 
 **Lead UI Developer at [On Page](https://www.onpage.it)** · Rimini, Italy · [andrianleah.github.io](https://andrianleah.github.io/) · [LinkedIn](https://www.linkedin.com/in/andrian-leah/)
 
-I have been building for the web since 2018. I like making tools that solve real problems, for customers or for myself, and I'm precise about how they look and how they behave. Born in Moldova and raised in Italy, I speak Romanian, Italian and English.
+I have been building for the web since 2018. I like making tools that solve real problems, for customers or for myself, and I'm precise about how they look and how they behave. I speak Romanian, Italian and English.
 
 **Open to full-time, fully remote positions as an employee.** I'm based in Rimini and not relocating.
 
@@ -33,7 +33,7 @@ The one open-source piece of my work: a desktop app for Windows, macOS and Linux
 
 ## Side projects
 
-Small tools for my own work and hobbies. Evenings are for my family, so they are AI-heavy by design: I set up the workflow and the architecture, agents write most of the code, and I review their choices, often while playing with my daughter. These three are the ones I use every day.
+Small tools for my own work and hobbies. Evenings are for my family, so they are AI-heavy by design: I set up the workflow and the architecture, agents write most of the code, and I review their choices. These three are the ones I use every day.
 
 ### <img src="icons/one-ai-memory.webp" width="28" height="28" alt=""> [One AI Memory](https://github.com/AndrianLeah/one-ai-memory)
 
@@ -68,4 +68,4 @@ Removes objects, people and reflections from photos with local AI models, inside
 
 ## Outside work
 
-I'm married, with a daughter born in 2026, so most of my free time is family time. I love travelling and seeing other cultures and landscapes, and I photograph those trips: my wife, landscapes, architecture. I pick up the electric or acoustic guitar now and then, I've assembled four mechanical keyboards and my own PC, and a good dinner with good wine is all I ask from an evening out.
+Most of my free time is family time. I love travelling and seeing other cultures and landscapes, and I photograph those trips: my family, landscapes, architecture. I pick up the electric or acoustic guitar now and then, I've assembled four mechanical keyboards and my own PC, and a good dinner with good wine is all I ask from an evening out.
