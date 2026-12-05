@@ -1,16 +1,18 @@
 # Andrian Leah
 
-**Lead UI Developer at [On Page](https://www.onpage.it)** · Rimini, Italy · [LinkedIn](https://www.linkedin.com/in/andrian-leah/)
+**Lead UI Developer at [On Page](https://www.onpage.it)** · Rimini, Italy · [andrianleah.github.io](https://andrianleah.github.io/) · [LinkedIn](https://www.linkedin.com/in/andrian-leah/)
 
 I have been building for the web since 2018. I like making tools that solve real problems, for customers or for myself, and I'm precise about how they look and how they behave. Born in Moldova and raised in Italy, I speak Romanian, Italian and English.
 
 **Open to full-time, fully remote positions as an employee.** I'm based in Rimini and not relocating.
 
+**→ [andrianleah.github.io](https://andrianleah.github.io/)**: the interactive version of this page, with my work, the AI workflow and my projects as field guides.
+
 ## At On Page
 
 On Page is a SaaS PIM (product information management) platform with more than 3,000 users at its business customers. In an R&D team of four, I own the whole user interface: requirements, UX analysis, design, implementation and tests. I also bring the UI and UX view to the company's product and planning decisions. Since late 2021 I have made over 10,000 commits to its front end.
 
-- **A design system, and the whole product rebuilt on it.** I designed an 87-component library, in eight languages with light and dark themes, and rewrote every page of the app on top of it. Every new page now has to follow it.
+- **A design system, and the whole product rebuilt on it.** Starting from an agency's base, I completed a 99-component library for every real case it missed, in eight languages with light and dark themes, and rebuilt every page of the app on it. Every new page follows it.
 - **Complex modules beyond the core PIM:** ticketing, Gantt planning, and a visual template builder that renders PIM data with loops, conditions and local data handling. Behind the builder is a separate Vue rendering library that also produces print-ready PDFs.
 - **An AI-assisted UI workflow** that I designed, so that colleagues who touch the front end only now and then still ship consistent, well-built pages. All three of my R&D colleagues work this way, and another colleague uses it for their own apps, which now share a coherent look they lacked before.
   1. Analyse the current behaviour and lock it in with characterization tests, unit and end-to-end.
@@ -58,7 +60,7 @@ Removes objects, people and reflections from photos with local AI models, inside
 
 ## Stack
 
-**Front end:** Vue 3, React, TypeScript, Vite, Tailwind CSS, Sass, Vue Router, vue-i18n, design systems
+**Front end:** Vue 3, React, TypeScript, Vite, Tailwind CSS, Sass, Vue Router, vue-i18n, Angular, design systems
 **Rich interfaces:** Konva (canvas), ECharts, Three.js, Tiptap, Monaco Editor, PDF.js
 **Testing:** Vitest, Playwright
 **Desktop and back end:** Electron, Tauri, Cloudflare Workers, Yjs and WebRTC
