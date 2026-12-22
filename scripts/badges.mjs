@@ -13,6 +13,7 @@ const OWNER = 'AndrianLeah'
 const REPOS = [
 	{ name: 'craft-mcp-hub', color: '#1ba572' },
 	{ name: 'ai-remove-lightcraft', color: '#f5c518' },
+	{ name: 'ai-account-manager', color: '#f95761' },
 	// Installs come from Cloudflare's Deploy button, so its release downloads count only updates
 	{ name: 'one-ai-memory', color: '#4c57be', downloads: false },
 ]

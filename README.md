@@ -54,7 +54,7 @@ Small tools for my own work and hobbies, AI-heavy by design because evenings are
 
 <table>
 <tr>
-<td width="56"><a href="https://github.com/AndrianLeah/one-ai-memory"><img src="icons/one-ai-memory.webp" width="48" height="48" alt=""></a></td>
+<td width="75"><a href="https://github.com/AndrianLeah/one-ai-memory"><img src="icons/one-ai-memory.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/one-ai-memory"><b>One AI Memory</b></a><br><i>Tell one AI, and they all remember.</i> One memory for Claude, ChatGPT, Gemini and Copilot, served as an MCP server from your own Cloudflare account.<br><sub>Cloudflare Workers · TypeScript · React</sub></td>
 <td width="160"><a href="https://github.com/AndrianLeah/one-ai-memory/stargazers"><img src="badges/one-ai-memory-stars.svg" alt="Stars"></a><br><a href="https://andrianleah.github.io/one-ai-memory/">Landing page</a></td>
 </tr>
@@ -68,6 +68,11 @@ Small tools for my own work and hobbies, AI-heavy by design because evenings are
 <td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft"><b>AI Remove</b></a><br>Removes objects, people and reflections from photos with local AI models, in LightCraft, Chromaforge or on its own.<br><sub>Python</sub></td>
 <td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft/stargazers"><img src="badges/ai-remove-lightcraft-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/ai-remove-lightcraft/releases"><img src="badges/ai-remove-lightcraft-downloads.svg" alt="Downloads"></a></td>
 </tr>
+<tr>
+<td><a href="https://github.com/AndrianLeah/ai-account-manager"><img src="icons/ai-account-manager.webp" width="48" height="48" alt=""></a></td>
+<td><a href="https://github.com/AndrianLeah/ai-account-manager"><b>AI Account Manager</b></a><br>An unofficial desktop app that keeps several Claude, Codex or VS Code accounts open at the same time, signing in only once for each.<br><sub>Rust · Tauri · TypeScript</sub></td>
+<td><a href="https://github.com/AndrianLeah/ai-account-manager/stargazers"><img src="badges/ai-account-manager-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/ai-account-manager/releases"><img src="badges/ai-account-manager-downloads.svg" alt="Downloads"></a></td>
+</tr>
 </table>
 
 ### Android TV
@@ -76,7 +81,7 @@ Apps for my NVIDIA Shield on an OLED TV, as one family: Material 3 Expressive on
 
 <table>
 <tr>
-<td width="56"><a href="https://github.com/AndrianLeah/lanternfish-launcher"><img src="icons/lanternfish-launcher.webp" width="48" height="48" alt=""></a></td>
+<td width="75"><a href="https://github.com/AndrianLeah/lanternfish-launcher"><img src="icons/lanternfish-launcher.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/lanternfish-launcher"><b>Lanternfish Launcher</b></a><br><i>Your apps. Your home. Lit up.</i> A launcher with no ads and no recommendations: a dark home with only your apps, each lit in its own colour.<br><sub>Kotlin · Compose for TV · Hilt · 700+ tests</sub></td>
 <td width="160"><a href="https://github.com/AndrianLeah/lanternfish-launcher/releases/latest/download/lanternfish-launcher.apk">Download the APK</a><br><a href="https://andrianleah.github.io/lanternfish-launcher/">Landing page</a></td>
 </tr>
@@ -96,7 +101,7 @@ Apps for my NVIDIA Shield on an OLED TV, as one family: Material 3 Expressive on
 
 <table>
 <tr>
-<td width="56"><a href="https://github.com/AndrianLeah/meshboard"><img src="icons/meshboard.webp" width="48" height="48" alt=""></a></td>
+<td width="75"><a href="https://github.com/AndrianLeah/meshboard"><img src="icons/meshboard.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/meshboard"><b>Meshboard</b></a><br>A whiteboard for team calls with no server and no accounts: notes, frames and connectors sync browser to browser.<br><sub>TypeScript · Yjs · WebRTC</sub></td>
 <td width="160"><a href="https://andrianleah.github.io/meshboard/">Live demo</a></td>
 </tr>
