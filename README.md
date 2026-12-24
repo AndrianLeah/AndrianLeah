@@ -61,7 +61,7 @@ Small tools for my own work and hobbies, AI-heavy by design because evenings are
 <tr>
 <td><a href="https://github.com/AndrianLeah/craft-mcp-hub"><img src="icons/craft-mcp-hub.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/craft-mcp-hub"><b>Craft MCP Hub</b></a><br>One shared MCP server per ArtCraft app, for every AI client: how I drive the ArtCraft suite from AI agents.<br><sub>Rust</sub></td>
-<td><a href="https://github.com/AndrianLeah/craft-mcp-hub/stargazers"><img src="badges/craft-mcp-hub-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/craft-mcp-hub/releases"><img src="badges/craft-mcp-hub-downloads.svg" alt="Downloads"></a></td>
+<td><a href="https://github.com/AndrianLeah/craft-mcp-hub/stargazers"><img src="badges/craft-mcp-hub-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/craft-mcp-hub/releases"><img src="badges/craft-mcp-hub-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/craft-mcp-hub/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft"><img src="icons/ai-remove-lightcraft.webp" width="48" height="48" alt=""></a></td>
