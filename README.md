@@ -66,7 +66,7 @@ Small tools for my own work and hobbies, AI-heavy by design because evenings are
 <tr>
 <td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft"><img src="icons/ai-remove-lightcraft.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft"><b>AI Remove</b></a><br>Removes objects, people and reflections from photos with local AI models, in LightCraft, Chromaforge or on its own.<br><sub>Python</sub></td>
-<td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft/stargazers"><img src="badges/ai-remove-lightcraft-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/ai-remove-lightcraft/releases"><img src="badges/ai-remove-lightcraft-downloads.svg" alt="Downloads"></a></td>
+<td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft/stargazers"><img src="badges/ai-remove-lightcraft-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/ai-remove-lightcraft/releases"><img src="badges/ai-remove-lightcraft-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/ai-remove-lightcraft/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/ai-account-manager"><img src="icons/ai-account-manager.webp" width="48" height="48" alt=""></a></td>
