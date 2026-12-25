@@ -95,6 +95,11 @@ Apps for my NVIDIA Shield on an OLED TV, as one family: Material 3 Expressive on
 <td><a href="https://github.com/AndrianLeah/xtra-tv"><b>Xtra TV</b></a><br><i>Twitch, made for the remote.</i> No ad breaks: the stream keeps playing from the channel's recording while the chat stays live. Built on <a href="https://github.com/crackededed/Xtra">Xtra</a>.<br><sub>Kotlin · Jetpack Compose · Media3</sub></td>
 <td><a href="https://github.com/AndrianLeah/xtra-tv/releases/latest/download/xtra-tv.apk">Download the APK</a><br><a href="https://andrianleah.github.io/xtra-tv/">Landing page</a></td>
 </tr>
+<tr>
+<td><a href="https://github.com/AndrianLeah/cathode"><img src="icons/cathode.webp" width="48" height="48" alt=""></a></td>
+<td><a href="https://github.com/AndrianLeah/cathode"><b>Cathode</b></a><br><i>Sit down. Press play.</i> A video client where comments, the description and live chat open beside the video, never over it. Built on <a href="https://github.com/yuliskov/SmartTube">SmartTube</a>'s engine.<br><sub>Kotlin · Jetpack Compose · Hilt</sub></td>
+<td><a href="https://github.com/AndrianLeah/cathode/releases/latest/download/cathode-armeabi-v7a.apk">Download the APK</a><br><a href="https://andrianleah.github.io/cathode/">Landing page</a></td>
+</tr>
 </table>
 
 ### Other
@@ -119,6 +124,7 @@ Apps for my NVIDIA Shield on an OLED TV, as one family: Material 3 Expressive on
 - **Lanternfish Launcher**: no screenshots. The page draws the launcher live, with its own springs and background shaders, so what you see is what the TV shows; a test fails on any value written outside the app's design tokens.
 - **Lanternfish Icon Pack**: the page is the pack. Every icon, searchable by app and filtered by category, with both kept in the address so a search can be shared.
 - **Xtra TV**: light in the dark. A pure black page whose only light is the app's mark, two beams drawn live in WebGL that part as you scroll and meet again at Install. The streams are invented low-poly 3D scenes, so no real streamer appears.
+- **Cathode**: a dark living room with the TV on. What it shows lights the walls, drawn live in WebGL. Scroll, and you sit down on the sofa, where a copy of the app's player runs a short film and every control on it works.
 
 </details>
 
