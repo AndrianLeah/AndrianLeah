@@ -16,6 +16,11 @@ const REPOS = [
 	{ name: 'ai-account-manager', color: '#f95761' },
 	// Installs come from Cloudflare's Deploy button, so its release downloads count only updates
 	{ name: 'one-ai-memory', color: '#4c57be', downloads: false },
+	// Android TV: only the APKs count, not the profiles and mappings released next to them
+	{ name: 'lanternfish-launcher', color: '#ffc25f', asset: '.apk' },
+	{ name: 'lanternfish-icon-pack', color: '#ff6626', asset: '.apk' },
+	{ name: 'xtra-tv', color: '#5d2fd5', asset: '.apk' },
+	{ name: 'cathode', color: '#f81f3c', asset: '.apk' },
 ]
 
 const headers = {
@@ -30,13 +35,17 @@ async function api(path) {
 	return response.json()
 }
 
-/** Downloads of every asset of every release, as shields.io's "downloads/total" counts them */
-async function totalDownloads(repo) {
+/**
+ * Downloads of every asset of every release, as shields.io's "downloads/total" counts them,
+ * or only of the assets whose name ends with `suffix`
+ */
+async function totalDownloads(repo, suffix = '') {
 	let total = 0
 	for (let page = 1; ; page++) {
 		const releases = await api(`/repos/${OWNER}/${repo}/releases?per_page=100&page=${page}`)
 		for (const release of releases)
-			for (const asset of release.assets) total += asset.download_count
+			for (const asset of release.assets)
+				if (asset.name.endsWith(suffix)) total += asset.download_count
 		if (releases.length < 100) return total
 	}
 }
@@ -81,12 +90,12 @@ function badge(label, value, color) {
 }
 
 await mkdir('badges', { recursive: true })
-for (const { name, color, downloads: withDownloads = true } of REPOS) {
+for (const { name, color, asset, downloads: withDownloads = true } of REPOS) {
 	const repo = await api(`/repos/${OWNER}/${name}`)
 	await writeFile(`badges/${name}-stars.svg`, badge('stars', metric(repo.stargazers_count), color))
 	let line = `${name}: ${repo.stargazers_count} stars`
 	if (withDownloads) {
-		const downloads = await totalDownloads(name)
+		const downloads = await totalDownloads(name, asset)
 		await writeFile(`badges/${name}-downloads.svg`, badge('downloads', metric(downloads), color))
 		line += `, ${downloads} downloads`
 	}
