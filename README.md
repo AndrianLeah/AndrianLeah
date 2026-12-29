@@ -56,22 +56,22 @@ Small tools for my own work and hobbies, AI-heavy by design because evenings are
 <tr>
 <td width="75"><a href="https://github.com/AndrianLeah/one-ai-memory"><img src="icons/one-ai-memory.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/one-ai-memory"><b>One AI Memory</b></a><br><i>Tell one AI, and they all remember.</i> One memory for Claude, ChatGPT, Gemini and Copilot, served as an MCP server from your own Cloudflare account.<br><sub>Cloudflare Workers · TypeScript · React</sub></td>
-<td width="160"><a href="https://github.com/AndrianLeah/one-ai-memory/stargazers"><img src="badges/one-ai-memory-stars.svg" alt="Stars"></a><br><a href="https://andrianleah.github.io/one-ai-memory/">Landing page</a></td>
+<td width="160"><a href="https://github.com/AndrianLeah/one-ai-memory"><img src="badges/one-ai-memory-stars.svg" alt="Stars"></a><br><a href="https://andrianleah.github.io/one-ai-memory/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/craft-mcp-hub"><img src="icons/craft-mcp-hub.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/craft-mcp-hub"><b>Craft MCP Hub</b></a><br>One shared MCP server per ArtCraft app, for every AI client: how I drive the ArtCraft suite from AI agents.<br><sub>Rust</sub></td>
-<td><a href="https://github.com/AndrianLeah/craft-mcp-hub/stargazers"><img src="badges/craft-mcp-hub-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/craft-mcp-hub/releases"><img src="badges/craft-mcp-hub-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/craft-mcp-hub/">Landing page</a></td>
+<td><a href="https://github.com/AndrianLeah/craft-mcp-hub"><img src="badges/craft-mcp-hub-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/craft-mcp-hub/releases"><img src="badges/craft-mcp-hub-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/craft-mcp-hub/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft"><img src="icons/ai-remove-lightcraft.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft"><b>AI Remove</b></a><br>Removes objects, people and reflections from photos with local AI models, in LightCraft, Chromaforge or on its own.<br><sub>Python</sub></td>
-<td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft/stargazers"><img src="badges/ai-remove-lightcraft-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/ai-remove-lightcraft/releases"><img src="badges/ai-remove-lightcraft-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/ai-remove-lightcraft/">Landing page</a></td>
+<td><a href="https://github.com/AndrianLeah/ai-remove-lightcraft"><img src="badges/ai-remove-lightcraft-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/ai-remove-lightcraft/releases"><img src="badges/ai-remove-lightcraft-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/ai-remove-lightcraft/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/ai-account-manager"><img src="icons/ai-account-manager.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/ai-account-manager"><b>AI Account Manager</b></a><br>An unofficial desktop app that keeps several Claude, Codex or VS Code accounts open at the same time, signing in only once for each.<br><sub>Rust · Tauri · TypeScript</sub></td>
-<td><a href="https://github.com/AndrianLeah/ai-account-manager/stargazers"><img src="badges/ai-account-manager-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/ai-account-manager/releases"><img src="badges/ai-account-manager-downloads.svg" alt="Downloads"></a></td>
+<td><a href="https://github.com/AndrianLeah/ai-account-manager"><img src="badges/ai-account-manager-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/ai-account-manager/releases"><img src="badges/ai-account-manager-downloads.svg" alt="Downloads"></a></td>
 </tr>
 </table>
 
@@ -83,22 +83,22 @@ Apps for my NVIDIA Shield on an OLED TV, as one family: Material 3 Expressive on
 <tr>
 <td width="75"><a href="https://github.com/AndrianLeah/lanternfish-launcher"><img src="icons/lanternfish-launcher.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/lanternfish-launcher"><b>Lanternfish Launcher</b></a><br><i>Your apps. Your home. Lit up.</i> A launcher with no ads and no recommendations: a dark home with only your apps, each lit in its own colour.<br><sub>Kotlin · Compose for TV · Hilt · 700+ tests</sub></td>
-<td width="160"><a href="https://github.com/AndrianLeah/lanternfish-launcher/releases/latest/download/lanternfish-launcher.apk">Download the APK</a><br><a href="https://andrianleah.github.io/lanternfish-launcher/">Landing page</a></td>
+<td width="160"><a href="https://github.com/AndrianLeah/lanternfish-launcher"><img src="badges/lanternfish-launcher-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/lanternfish-launcher/releases"><img src="badges/lanternfish-launcher-downloads.svg" alt="Downloads"></a><br><a href="https://github.com/AndrianLeah/lanternfish-launcher/releases/latest/download/lanternfish-launcher.apk">Download the APK</a><br><a href="https://andrianleah.github.io/lanternfish-launcher/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/lanternfish-icon-pack"><img src="icons/lanternfish-icon-pack.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/lanternfish-icon-pack"><b>Lanternfish Icon Pack</b></a><br><i>Every app's own icon, in one colour.</i> 92 themed icons for the TV apps that never shipped one, for Lanternfish, Nova, ADW and other launchers.<br><sub>Kotlin · Compose for TV · Python</sub></td>
-<td><a href="https://github.com/AndrianLeah/lanternfish-icon-pack/releases/latest/download/lanternfish-icon-pack.apk">Download the APK</a><br><a href="https://andrianleah.github.io/lanternfish-icon-pack/">Landing page</a></td>
+<td><a href="https://github.com/AndrianLeah/lanternfish-icon-pack"><img src="badges/lanternfish-icon-pack-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/lanternfish-icon-pack/releases"><img src="badges/lanternfish-icon-pack-downloads.svg" alt="Downloads"></a><br><a href="https://github.com/AndrianLeah/lanternfish-icon-pack/releases/latest/download/lanternfish-icon-pack.apk">Download the APK</a><br><a href="https://andrianleah.github.io/lanternfish-icon-pack/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/xtra-tv"><img src="icons/xtra-tv.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/xtra-tv"><b>Xtra TV</b></a><br><i>Twitch, made for the remote.</i> No ad breaks: the stream keeps playing from the channel's recording while the chat stays live. Built on <a href="https://github.com/crackededed/Xtra">Xtra</a>.<br><sub>Kotlin · Jetpack Compose · Media3</sub></td>
-<td><a href="https://github.com/AndrianLeah/xtra-tv/releases/latest/download/xtra-tv.apk">Download the APK</a><br><a href="https://andrianleah.github.io/xtra-tv/">Landing page</a></td>
+<td><a href="https://github.com/AndrianLeah/xtra-tv"><img src="badges/xtra-tv-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/xtra-tv/releases"><img src="badges/xtra-tv-downloads.svg" alt="Downloads"></a><br><a href="https://github.com/AndrianLeah/xtra-tv/releases/latest/download/xtra-tv.apk">Download the APK</a><br><a href="https://andrianleah.github.io/xtra-tv/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/cathode"><img src="icons/cathode.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/cathode"><b>Cathode</b></a><br><i>Sit down. Press play.</i> A video client where comments, the description and live chat open beside the video, never over it. Built on <a href="https://github.com/yuliskov/SmartTube">SmartTube</a>'s engine.<br><sub>Kotlin · Jetpack Compose · Hilt</sub></td>
-<td><a href="https://github.com/AndrianLeah/cathode/releases/latest/download/cathode-armeabi-v7a.apk">Download the APK</a><br><a href="https://andrianleah.github.io/cathode/">Landing page</a></td>
+<td><a href="https://github.com/AndrianLeah/cathode"><img src="badges/cathode-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/cathode/releases"><img src="badges/cathode-downloads.svg" alt="Downloads"></a><br><a href="https://github.com/AndrianLeah/cathode/releases/latest/download/cathode-armeabi-v7a.apk">Download the APK</a><br><a href="https://andrianleah.github.io/cathode/">Landing page</a></td>
 </tr>
 </table>
 
@@ -116,17 +116,6 @@ Apps for my NVIDIA Shield on an OLED TV, as one family: Material 3 Expressive on
 <td><a href="https://andrianleah.github.io/String-Tuner/">Live demo</a></td>
 </tr>
 </table>
-
-<details>
-<summary><strong>The landing pages</strong>: each gets its own idea, never a template</summary>
-
-- **One AI Memory**: a field notebook in the app's own look, paper, hairlines and a serif, that explains the product with its own pictures: each assistant writes in its own ink. Without JavaScript, or with reduced motion, it simply shows its final state.
-- **Lanternfish Launcher**: no screenshots. The page draws the launcher live, with its own springs and background shaders, so what you see is what the TV shows; a test fails on any value written outside the app's design tokens.
-- **Lanternfish Icon Pack**: the page is the pack. Every icon, searchable by app and filtered by category, with both kept in the address so a search can be shared.
-- **Xtra TV**: light in the dark. A pure black page whose only light is the app's mark, two beams drawn live in WebGL that part as you scroll and meet again at Install. The streams are invented low-poly 3D scenes, so no real streamer appears.
-- **Cathode**: a dark living room with the TV on. What it shows lights the walls, drawn live in WebGL. Scroll, and you sit down on the sofa, where a copy of the app's player runs a short film and every control on it works.
-
-</details>
 
 ## Stack
 
