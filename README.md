@@ -83,22 +83,22 @@ Apps for my NVIDIA Shield on an OLED TV, as one family: Material 3 Expressive on
 <tr>
 <td width="75"><a href="https://github.com/AndrianLeah/lanternfish-launcher"><img src="icons/lanternfish-launcher.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/lanternfish-launcher"><b>Lanternfish Launcher</b></a><br><i>Your apps. Your home. Lit up.</i> A launcher with no ads and no recommendations: a dark home with only your apps, each lit in its own colour.<br><sub>Kotlin · Compose for TV · Hilt · 700+ tests</sub></td>
-<td width="160"><a href="https://github.com/AndrianLeah/lanternfish-launcher"><img src="badges/lanternfish-launcher-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/lanternfish-launcher/releases"><img src="badges/lanternfish-launcher-downloads.svg" alt="Downloads"></a><br><a href="https://github.com/AndrianLeah/lanternfish-launcher/releases/latest/download/lanternfish-launcher.apk">Download the APK</a><br><a href="https://andrianleah.github.io/lanternfish-launcher/">Landing page</a></td>
+<td width="160"><a href="https://github.com/AndrianLeah/lanternfish-launcher"><img src="badges/lanternfish-launcher-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/lanternfish-launcher/releases"><img src="badges/lanternfish-launcher-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/lanternfish-launcher/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/lanternfish-icon-pack"><img src="icons/lanternfish-icon-pack.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/lanternfish-icon-pack"><b>Lanternfish Icon Pack</b></a><br><i>Every app's own icon, in one colour.</i> 92 themed icons for the TV apps that never shipped one, for Lanternfish, Nova, ADW and other launchers.<br><sub>Kotlin · Compose for TV · Python</sub></td>
-<td><a href="https://github.com/AndrianLeah/lanternfish-icon-pack"><img src="badges/lanternfish-icon-pack-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/lanternfish-icon-pack/releases"><img src="badges/lanternfish-icon-pack-downloads.svg" alt="Downloads"></a><br><a href="https://github.com/AndrianLeah/lanternfish-icon-pack/releases/latest/download/lanternfish-icon-pack.apk">Download the APK</a><br><a href="https://andrianleah.github.io/lanternfish-icon-pack/">Landing page</a></td>
+<td><a href="https://github.com/AndrianLeah/lanternfish-icon-pack"><img src="badges/lanternfish-icon-pack-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/lanternfish-icon-pack/releases"><img src="badges/lanternfish-icon-pack-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/lanternfish-icon-pack/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/xtra-tv"><img src="icons/xtra-tv.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/xtra-tv"><b>Xtra TV</b></a><br><i>Twitch, made for the remote.</i> No ad breaks: the stream keeps playing from the channel's recording while the chat stays live. Built on <a href="https://github.com/crackededed/Xtra">Xtra</a>.<br><sub>Kotlin · Jetpack Compose · Media3</sub></td>
-<td><a href="https://github.com/AndrianLeah/xtra-tv"><img src="badges/xtra-tv-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/xtra-tv/releases"><img src="badges/xtra-tv-downloads.svg" alt="Downloads"></a><br><a href="https://github.com/AndrianLeah/xtra-tv/releases/latest/download/xtra-tv.apk">Download the APK</a><br><a href="https://andrianleah.github.io/xtra-tv/">Landing page</a></td>
+<td><a href="https://github.com/AndrianLeah/xtra-tv"><img src="badges/xtra-tv-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/xtra-tv/releases"><img src="badges/xtra-tv-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/xtra-tv/">Landing page</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/cathode"><img src="icons/cathode.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/cathode"><b>Cathode</b></a><br><i>Sit down. Press play.</i> A video client where comments, the description and live chat open beside the video, never over it. Built on <a href="https://github.com/yuliskov/SmartTube">SmartTube</a>'s engine.<br><sub>Kotlin · Jetpack Compose · Hilt</sub></td>
-<td><a href="https://github.com/AndrianLeah/cathode"><img src="badges/cathode-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/cathode/releases"><img src="badges/cathode-downloads.svg" alt="Downloads"></a><br><a href="https://github.com/AndrianLeah/cathode/releases/latest/download/cathode-armeabi-v7a.apk">Download the APK</a><br><a href="https://andrianleah.github.io/cathode/">Landing page</a></td>
+<td><a href="https://github.com/AndrianLeah/cathode"><img src="badges/cathode-stars.svg" alt="Stars"></a><br><a href="https://github.com/AndrianLeah/cathode/releases"><img src="badges/cathode-downloads.svg" alt="Downloads"></a><br><a href="https://andrianleah.github.io/cathode/">Landing page</a></td>
 </tr>
 </table>
 
