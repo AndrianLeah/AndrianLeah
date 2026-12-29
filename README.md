@@ -106,9 +106,14 @@ Apps for my NVIDIA Shield on an OLED TV, as one family: Material 3 Expressive on
 
 <table>
 <tr>
-<td width="75"><a href="https://github.com/AndrianLeah/meshboard"><img src="icons/meshboard.webp" width="48" height="48" alt=""></a></td>
+<td width="75"><a href="https://github.com/AndrianLeah/potsy"><img src="icons/potsy.webp" width="48" height="48" alt=""></a></td>
+<td><a href="https://github.com/AndrianLeah/potsy"><b>Potsy</b></a><br>A family app that keeps house plants alive: it learns when each one needs water, reminds everyone and works offline, on your own free accounts.<br><sub>Vue · TypeScript · Cloudflare Workers</sub></td>
+<td width="160"><a href="https://andrianleah.github.io/potsy/">Landing page</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/AndrianLeah/meshboard"><img src="icons/meshboard.webp" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/AndrianLeah/meshboard"><b>Meshboard</b></a><br>A whiteboard for team calls with no server and no accounts: notes, frames and connectors sync browser to browser.<br><sub>TypeScript · Yjs · WebRTC</sub></td>
-<td width="160"><a href="https://andrianleah.github.io/meshboard/">Live demo</a></td>
+<td><a href="https://andrianleah.github.io/meshboard/">Live demo</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AndrianLeah/String-Tuner"><img src="icons/string-tuner.webp" width="48" height="48" alt=""></a></td>
